@@ -20,7 +20,7 @@ kotlin = "2.5.0"
 
 # Compose Multiplatform
 composeMultiplatform = "1.13.0"
-composeMultiplatformMaterial3 = "1.13.0-rc01"
+composeMultiplatformMaterial3 = "1.13.0"
 
 # AndroidX
 androidx-activity = "1.13.0"

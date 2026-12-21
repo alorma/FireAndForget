@@ -9,7 +9,7 @@ agp = "9.5.3"
 android-minSdk = "21"
 android-minSdkSample = "34"
 android-compileSdk = "37"
-android-compileSdkMinor = "1"
+android-compileSdkMinor = "2"
 android-targetSdk = "36"
 
 # Publishing

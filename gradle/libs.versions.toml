@@ -9,7 +9,7 @@ agp = "9.5.3"
 android-minSdk = "21"
 android-minSdkSample = "34"
 android-compileSdk = "37"
-android-compileSdkMinor = "1"
+android-compileSdkMinor = "2"
 android-targetSdk = "36"
 
 # Publishing
@@ -20,7 +20,7 @@ kotlin = "2.5.0"
 
 # Compose Multiplatform
 composeMultiplatform = "1.13.0"
-composeMultiplatformMaterial3 = "1.13.0-rc01"
+composeMultiplatformMaterial3 = "1.14.0-alpha01"
 
 # AndroidX
 androidx-activity = "1.13.0"
